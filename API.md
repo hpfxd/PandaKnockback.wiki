@@ -1,5 +1,3 @@
-# API
-
 Other plugins are able to interact with PandaKnockback in order to provide more customization than would normally be
 possible. To start, you'll first need to depend on the plugin JAR. It is recommended you use a build system such as
 Gradle or Maven for this:
