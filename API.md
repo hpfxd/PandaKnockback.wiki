@@ -39,7 +39,7 @@ dependencies {
 ```
 </details>
 
-## Concepts
+# Concepts
 
 - `ValueSource`: This is an interface which provides the actual `double` number for a knockback setting.
   - `ConstantValue`: This implementation of `ValueSource` simply provides a constant value which was provided during construction.
@@ -56,7 +56,7 @@ dependencies {
   - `PersistedProfileService`: This is the default provided implementation of `KnockbackProfileService`. This
     implementation provides additional methods for retrieving the loaded knockback profiles from `profiles.yml`.
 
-## Applying a knockback profile to a player
+# Applying a knockback profile to a player
 
 ```java
 Player player = ...;
@@ -80,7 +80,7 @@ if (service instanceof PersistedProfileService) {
 }
 ```
 
-## Creating a knockback profile
+# Creating a knockback profile
 
 ```java
 // First, construct an instance of KnockbackSettings which the profile will use
@@ -98,7 +98,7 @@ KnockbackProfile profile = KnockbackProfile.constant(settings);
 // You can then apply the profile to a player using the setProfile method of KnockbackProfileService.
 ```
 
-## Setting values for individual attacks
+# Setting values for individual attacks
 
 If your use case requires different knockback settings for each attack, you can bypass the profile system entirely and
 listen to the below events instead.
@@ -109,7 +109,7 @@ listen to the below events instead.
 
 To see how the plugin uses these events to apply profiles, see [`ProfileApplicationListener`](https://github.com/hpfxd/PandaKnockback/blob/master/src/main/java/com/hpfxd/pandaknockback/ProfileApplicationHandler.java)
 
-## Implementing knockback yourself
+# Implementing knockback yourself
 
 If the plugin doesn't provide enough flexibility or settings for your use case, it's possible to implement knockback
 handling in your own plugin instead! See [`AttackListener`](https://github.com/hpfxd/PandaKnockback/blob/master/src/main/java/com/hpfxd/pandaknockback/AttackListener.java) to learn how the plugin uses `EntityDamageByEntityEvent`
